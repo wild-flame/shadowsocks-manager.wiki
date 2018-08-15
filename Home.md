@@ -9,6 +9,8 @@ $ git clone https://github.com/wildflame/shadowsocks-manager-docker ## 将 code 
 $ docker-compose up -d
 ```
 
+TODO: 将 ss-manager ss-server 与 shadowsocks-manager 解耦。
+
 # code 目录
 
 TODO: gulp 然后上传到 npm，生产环境直接运行 npm install -g shadowsocks-manager
@@ -17,8 +19,9 @@ TODO: gulp 然后上传到 npm，生产环境直接运行 npm install -g shadows
 $ git clone https://github.com/wildflame/shadowsocks-manager
 ```
 
-# 节点，不使用 webgui
+# 节点，不使用 webgui 的 shadowsocks-manager
 
 ```
-docker pull liukangxu/ssmgr
+$ docker pull liukangxu/ssmgr
 ```
+
