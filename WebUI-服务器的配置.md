@@ -7,7 +7,7 @@ code 目录被设置成 submodule 了。
 ```
 
 ```
-$ git clone https://github.com/wildflame/shadowsocks-manager-docker ## 将 code 目录要清空
+$ git clone https://github.com/wildflame/shadowsocks-manager-docker // 将 code 目录要清空
 $ docker-compose up -d
 ```
 
