@@ -2,8 +2,13 @@
 
 # docker
 
+在服务器上安装 docker
+
 ```
-code 目录被设置成 submodule 了。
+curl -fsSL get.docker.com -o get-docker.sh && sh get-docker.sh && rm -f get-docker.sh
+
+# if docker is not running 
+systemctl start docker
 ```
 
 ```
