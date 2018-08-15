@@ -17,3 +17,8 @@ TODO: gulp 然后上传到 npm，生产环境直接运行 npm install -g shadows
 $ git clone https://github.com/wildflame/shadowsocks-manager
 ```
 
+# 节点，不使用 webgui
+
+```
+docker pull liukangxu/ssmgr
+```
