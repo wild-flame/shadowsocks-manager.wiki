@@ -31,5 +31,9 @@ TODO: gulp 然后上传到 npm，生产环境直接运行 npm install -g shadows
 $ git clone https://github.com/wild-flame/shadowsocks-manager
 ```
 
+修改 supervisor 的配置，运行 ssmgr 
+
+# nginx 服务器的配置 
+
 
 
