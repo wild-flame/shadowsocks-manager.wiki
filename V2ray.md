@@ -39,3 +39,15 @@ iptables -I INPUT -s 140.205.225.205/32 -j DROP
 iptables -I INPUT -s 140.205.225.195/32 -j DROP
 iptables -I INPUT -s 140.205.225.204/32 -j DROP
 ```
+
+## 配置文件写好后一键启动
+
+配置文件放在
+
+```
+/src/docker/v2ray 
+```
+
+```
+docker run -v /etc/v2ray:/srv/docker/v2ray -p 5555:5555 -p 6666:6666v2ray/official:latest v2ray -config /etc/v2ray/config.json
+```
