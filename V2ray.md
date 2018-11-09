@@ -49,5 +49,5 @@ iptables -I INPUT -s 140.205.225.204/32 -j DROP
 ```
 
 ```
-docker run -v /etc/v2ray:/srv/docker/v2ray -p 5555:5555 -p 6666:6666v2ray/official:latest v2ray -config /etc/v2ray/config.json
+docker run -v /etc/v2ray:/srv/docker/v2ray -p 5555:5555 -p 6666:6666 v2ray/official:latest v2ray -config /etc/v2ray/config.json
 ```
